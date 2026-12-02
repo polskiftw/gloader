@@ -135,6 +135,13 @@ GLoader 0.3.0-alpha (commit `7fc44122dae7c9d52edf88658ca7f08dfc1779aa`) passed a
 
 This was a dedicated-server smoke test, not gameplay validation. Steam Linux client and graphical Host & Play on 1.4.6.1 have not been verified.
 
+
+### Standalone Linux dedicated server (1.4.6.2)
+
+GLoader 0.3.0-alpha (source `9a8edd4826c0bda195a8429beb8fd47a49e40713`) was also smoke-tested against Re-Logic’s [official Terraria 1.4.6.2 dedicated server](https://terraria.org/api/download/pc-dedicated-server/terraria-server-1462.zip) on Linux x86-64. The stock launcher, `gloader --server`, and `gloader --vanilla --server` each accepted a loopback TCP connection, saved a disposable world, and shut down cleanly. Only the modded run compiled and loaded the raw C# test mod. Original server files remained unchanged.
+
+This did not test a Terraria client joining, UPnP, LAN discovery, or Steam Host & Play.
+
 See `DGD.md` for the canonical architecture and implementation record.
 
 ## Licensing
